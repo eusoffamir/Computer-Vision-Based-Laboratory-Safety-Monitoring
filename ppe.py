@@ -10,7 +10,7 @@ from ultralytics import YOLO
 # =====================================================================
 # PATH CONFIGURATION
 # =====================================================================
-MODEL_PATH = os.path.join("model", "best.pt")
+MODEL_PATH = os.path.join("model", "ppe.pt")
 LOG_DIR = "data"
 LOG_FILE = os.path.join(LOG_DIR, "ppe_safety_log.csv")
 
