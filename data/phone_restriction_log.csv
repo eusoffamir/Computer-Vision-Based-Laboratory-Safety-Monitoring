@@ -5,3 +5,25 @@ Timestamp,Event Status,Details
 2026-06-10 15:23:49,WARNING,Phone detected on screen.
 2026-06-10 15:23:55,UNSAFE,CRITICAL: Continuous phone usage breach. Devices: 1
 2026-06-10 15:23:56,SAFE,No restricted devices on screen.
+2026-06-10 18:59:13,WARNING,Phone detected.
+2026-06-10 18:59:18,UNSAFE,Continuous breach.
+2026-06-10 18:59:21,SAFE,Zone secure.
+2026-06-10 18:59:22,WARNING,Phone detected.
+2026-06-10 18:59:23,SAFE,Zone secure.
+2026-06-10 18:59:23,WARNING,Phone detected.
+2026-06-10 18:59:25,SAFE,Zone secure.
+2026-06-10 18:59:26,WARNING,Phone detected.
+2026-06-10 18:59:28,SAFE,Zone secure.
+2026-06-10 18:59:29,WARNING,Phone detected.
+2026-06-10 18:59:30,SAFE,Zone secure.
+2026-06-10 18:59:31,WARNING,Phone detected.
+2026-06-10 18:59:31,SAFE,Zone secure.
+2026-06-10 18:59:33,WARNING,Phone detected.
+2026-06-10 18:59:33,SAFE,Zone secure.
+2026-06-10 18:59:34,WARNING,Phone detected.
+2026-06-10 18:59:34,SAFE,Zone secure.
+2026-06-10 18:59:35,WARNING,Phone detected.
+2026-06-10 18:59:36,SAFE,Zone secure.
+2026-06-10 18:59:42,WARNING,Phone detected.
+2026-06-10 18:59:47,UNSAFE,Continuous breach.
+2026-06-10 18:59:58,SAFE,Zone secure.
